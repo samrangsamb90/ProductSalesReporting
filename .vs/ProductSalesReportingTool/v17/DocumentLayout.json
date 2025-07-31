@@ -1,0 +1,273 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\coding\\c#\\ProductSalesReportingTool\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3702013B-EF99-41EC-8DE6-B13C75F41795}|ProductSalesReportingTool\\ProductSalesReportingTool.csproj|c:\\coding\\c#\\productsalesreportingtool\\productsalesreportingtool\\reports\\salesreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3702013B-EF99-41EC-8DE6-B13C75F41795}|ProductSalesReportingTool\\ProductSalesReportingTool.csproj|solutionrelative:productsalesreportingtool\\reports\\salesreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3702013B-EF99-41EC-8DE6-B13C75F41795}|ProductSalesReportingTool\\ProductSalesReportingTool.csproj|c:\\coding\\c#\\productsalesreportingtool\\productsalesreportingtool\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{3702013B-EF99-41EC-8DE6-B13C75F41795}|ProductSalesReportingTool\\ProductSalesReportingTool.csproj|solutionrelative:productsalesreportingtool\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3702013B-EF99-41EC-8DE6-B13C75F41795}|ProductSalesReportingTool\\ProductSalesReportingTool.csproj|c:\\coding\\c#\\productsalesreportingtool\\productsalesreportingtool\\logs\\errors.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3702013B-EF99-41EC-8DE6-B13C75F41795}|ProductSalesReportingTool\\ProductSalesReportingTool.csproj|solutionrelative:productsalesreportingtool\\logs\\errors.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3702013B-EF99-41EC-8DE6-B13C75F41795}|ProductSalesReportingTool\\ProductSalesReportingTool.csproj|c:\\coding\\c#\\productsalesreportingtool\\productsalesreportingtool\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3702013B-EF99-41EC-8DE6-B13C75F41795}|ProductSalesReportingTool\\ProductSalesReportingTool.csproj|solutionrelative:productsalesreportingtool\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3702013B-EF99-41EC-8DE6-B13C75F41795}|ProductSalesReportingTool\\ProductSalesReportingTool.csproj|c:\\coding\\c#\\productsalesreportingtool\\productsalesreportingtool\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3702013B-EF99-41EC-8DE6-B13C75F41795}|ProductSalesReportingTool\\ProductSalesReportingTool.csproj|solutionrelative:productsalesreportingtool\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3702013B-EF99-41EC-8DE6-B13C75F41795}|ProductSalesReportingTool\\ProductSalesReportingTool.csproj|c:\\coding\\c#\\productsalesreportingtool\\productsalesreportingtool\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3702013B-EF99-41EC-8DE6-B13C75F41795}|ProductSalesReportingTool\\ProductSalesReportingTool.csproj|solutionrelative:productsalesreportingtool\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3702013B-EF99-41EC-8DE6-B13C75F41795}|ProductSalesReportingTool\\ProductSalesReportingTool.csproj|c:\\coding\\c#\\productsalesreportingtool\\productsalesreportingtool\\reports\\salesreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3702013B-EF99-41EC-8DE6-B13C75F41795}|ProductSalesReportingTool\\ProductSalesReportingTool.csproj|solutionrelative:productsalesreportingtool\\reports\\salesreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3702013B-EF99-41EC-8DE6-B13C75F41795}|ProductSalesReportingTool\\ProductSalesReportingTool.csproj|c:\\coding\\c#\\productsalesreportingtool\\productsalesreportingtool\\reports\\salesreport.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3702013B-EF99-41EC-8DE6-B13C75F41795}|ProductSalesReportingTool\\ProductSalesReportingTool.csproj|solutionrelative:productsalesreportingtool\\reports\\salesreport.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3702013B-EF99-41EC-8DE6-B13C75F41795}|ProductSalesReportingTool\\ProductSalesReportingTool.csproj|c:\\coding\\c#\\productsalesreportingtool\\productsalesreportingtool\\reports\\salesreport.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{3702013B-EF99-41EC-8DE6-B13C75F41795}|ProductSalesReportingTool\\ProductSalesReportingTool.csproj|solutionrelative:productsalesreportingtool\\reports\\salesreport.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3702013B-EF99-41EC-8DE6-B13C75F41795}|ProductSalesReportingTool\\ProductSalesReportingTool.csproj|c:\\coding\\c#\\productsalesreportingtool\\productsalesreportingtool\\forms\\mainform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{3702013B-EF99-41EC-8DE6-B13C75F41795}|ProductSalesReportingTool\\ProductSalesReportingTool.csproj|solutionrelative:productsalesreportingtool\\forms\\mainform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3702013B-EF99-41EC-8DE6-B13C75F41795}|ProductSalesReportingTool\\ProductSalesReportingTool.csproj|c:\\coding\\c#\\productsalesreportingtool\\productsalesreportingtool\\forms\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3702013B-EF99-41EC-8DE6-B13C75F41795}|ProductSalesReportingTool\\ProductSalesReportingTool.csproj|solutionrelative:productsalesreportingtool\\forms\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3702013B-EF99-41EC-8DE6-B13C75F41795}|ProductSalesReportingTool\\ProductSalesReportingTool.csproj|c:\\coding\\c#\\productsalesreportingtool\\productsalesreportingtool\\dataaccess\\salesdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3702013B-EF99-41EC-8DE6-B13C75F41795}|ProductSalesReportingTool\\ProductSalesReportingTool.csproj|solutionrelative:productsalesreportingtool\\dataaccess\\salesdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3702013B-EF99-41EC-8DE6-B13C75F41795}|ProductSalesReportingTool\\ProductSalesReportingTool.csproj|c:\\coding\\c#\\productsalesreportingtool\\productsalesreportingtool\\dtos\\saledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3702013B-EF99-41EC-8DE6-B13C75F41795}|ProductSalesReportingTool\\ProductSalesReportingTool.csproj|solutionrelative:productsalesreportingtool\\dtos\\saledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}|NewFolder1{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}|C:\\coding\\c#\\ProductSalesReportingTool\\CreateAndSeedProductSales.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}|NewFolder1{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}|solutionrelative:CreateAndSeedProductSales.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}|NewFolder1{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}|C:\\coding\\c#\\ProductSalesReportingTool\\CreateAndSeedProductSales.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}|NewFolder1{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}|solutionrelative:CreateAndSeedProductSales.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SalesReport.Designer.cs",
+              "DocumentMoniker": "C:\\coding\\c#\\ProductSalesReportingTool\\ProductSalesReportingTool\\Reports\\SalesReport.Designer.cs",
+              "RelativeDocumentMoniker": "ProductSalesReportingTool\\Reports\\SalesReport.Designer.cs",
+              "ToolTip": "C:\\coding\\c#\\ProductSalesReportingTool\\ProductSalesReportingTool\\Reports\\SalesReport.Designer.cs",
+              "RelativeToolTip": "ProductSalesReportingTool\\Reports\\SalesReport.Designer.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAQwBwBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T12:36:00.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SalesReport.cs [Design]",
+              "DocumentMoniker": "C:\\coding\\c#\\ProductSalesReportingTool\\ProductSalesReportingTool\\Reports\\SalesReport.cs",
+              "RelativeDocumentMoniker": "ProductSalesReportingTool\\Reports\\SalesReport.cs",
+              "ToolTip": "C:\\coding\\c#\\ProductSalesReportingTool\\ProductSalesReportingTool\\Reports\\SalesReport.cs [Design]",
+              "RelativeToolTip": "ProductSalesReportingTool\\Reports\\SalesReport.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T11:11:30.956Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\coding\\c#\\ProductSalesReportingTool\\ProductSalesReportingTool\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "ProductSalesReportingTool\\Forms\\MainForm.cs",
+              "ToolTip": "C:\\coding\\c#\\ProductSalesReportingTool\\ProductSalesReportingTool\\Forms\\MainForm.cs",
+              "RelativeToolTip": "ProductSalesReportingTool\\Forms\\MainForm.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwCUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T08:37:10.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\coding\\c#\\ProductSalesReportingTool\\ProductSalesReportingTool\\Program.cs",
+              "RelativeDocumentMoniker": "ProductSalesReportingTool\\Program.cs",
+              "ToolTip": "C:\\coding\\c#\\ProductSalesReportingTool\\ProductSalesReportingTool\\Program.cs",
+              "RelativeToolTip": "ProductSalesReportingTool\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T06:41:49.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\coding\\c#\\ProductSalesReportingTool\\ProductSalesReportingTool\\App.config",
+              "RelativeDocumentMoniker": "ProductSalesReportingTool\\App.config",
+              "ToolTip": "C:\\coding\\c#\\ProductSalesReportingTool\\ProductSalesReportingTool\\App.config",
+              "RelativeToolTip": "ProductSalesReportingTool\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-07-31T09:02:55.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "errors.txt",
+              "DocumentMoniker": "C:\\coding\\c#\\ProductSalesReportingTool\\ProductSalesReportingTool\\logs\\errors.txt",
+              "RelativeDocumentMoniker": "ProductSalesReportingTool\\logs\\errors.txt",
+              "ToolTip": "C:\\coding\\c#\\ProductSalesReportingTool\\ProductSalesReportingTool\\logs\\errors.txt",
+              "RelativeToolTip": "ProductSalesReportingTool\\logs\\errors.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-07-31T07:49:55.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SalesReport.cs",
+              "DocumentMoniker": "C:\\coding\\c#\\ProductSalesReportingTool\\ProductSalesReportingTool\\Reports\\SalesReport.cs",
+              "RelativeDocumentMoniker": "ProductSalesReportingTool\\Reports\\SalesReport.cs",
+              "ToolTip": "C:\\coding\\c#\\ProductSalesReportingTool\\ProductSalesReportingTool\\Reports\\SalesReport.cs",
+              "RelativeToolTip": "ProductSalesReportingTool\\Reports\\SalesReport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T12:48:09.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "C:\\coding\\c#\\ProductSalesReportingTool\\ProductSalesReportingTool\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "ProductSalesReportingTool\\Forms\\MainForm.cs",
+              "ToolTip": "C:\\coding\\c#\\ProductSalesReportingTool\\ProductSalesReportingTool\\Forms\\MainForm.cs [Design]",
+              "RelativeToolTip": "ProductSalesReportingTool\\Forms\\MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T08:10:24.529Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SalesReport.resx",
+              "DocumentMoniker": "C:\\coding\\c#\\ProductSalesReportingTool\\ProductSalesReportingTool\\Reports\\SalesReport.resx",
+              "RelativeDocumentMoniker": "ProductSalesReportingTool\\Reports\\SalesReport.resx",
+              "ToolTip": "C:\\coding\\c#\\ProductSalesReportingTool\\ProductSalesReportingTool\\Reports\\SalesReport.resx",
+              "RelativeToolTip": "ProductSalesReportingTool\\Reports\\SalesReport.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-07-31T12:36:03.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainForm.resx",
+              "DocumentMoniker": "C:\\coding\\c#\\ProductSalesReportingTool\\ProductSalesReportingTool\\Forms\\MainForm.resx",
+              "RelativeDocumentMoniker": "ProductSalesReportingTool\\Forms\\MainForm.resx",
+              "ToolTip": "C:\\coding\\c#\\ProductSalesReportingTool\\ProductSalesReportingTool\\Forms\\MainForm.resx",
+              "RelativeToolTip": "ProductSalesReportingTool\\Forms\\MainForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-07-31T12:35:35.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "C:\\coding\\c#\\ProductSalesReportingTool\\ProductSalesReportingTool\\Forms\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "ProductSalesReportingTool\\Forms\\MainForm.Designer.cs",
+              "ToolTip": "C:\\coding\\c#\\ProductSalesReportingTool\\ProductSalesReportingTool\\Forms\\MainForm.Designer.cs",
+              "RelativeToolTip": "ProductSalesReportingTool\\Forms\\MainForm.Designer.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T12:35:33.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SalesData.cs",
+              "DocumentMoniker": "C:\\coding\\c#\\ProductSalesReportingTool\\ProductSalesReportingTool\\DataAccess\\SalesData.cs",
+              "RelativeDocumentMoniker": "ProductSalesReportingTool\\DataAccess\\SalesData.cs",
+              "ToolTip": "C:\\coding\\c#\\ProductSalesReportingTool\\ProductSalesReportingTool\\DataAccess\\SalesData.cs",
+              "RelativeToolTip": "ProductSalesReportingTool\\DataAccess\\SalesData.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T06:56:29.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SaleDto.cs",
+              "DocumentMoniker": "C:\\coding\\c#\\ProductSalesReportingTool\\ProductSalesReportingTool\\Dtos\\SaleDto.cs",
+              "RelativeDocumentMoniker": "ProductSalesReportingTool\\Dtos\\SaleDto.cs",
+              "ToolTip": "C:\\coding\\c#\\ProductSalesReportingTool\\ProductSalesReportingTool\\Dtos\\SaleDto.cs",
+              "RelativeToolTip": "ProductSalesReportingTool\\Dtos\\SaleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T06:51:02.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CreateAndSeedProductSales.sql ",
+              "DocumentMoniker": "C:\\coding\\c#\\ProductSalesReportingTool\\CreateAndSeedProductSales.sql",
+              "RelativeDocumentMoniker": "CreateAndSeedProductSales.sql",
+              "ToolTip": "C:\\coding\\c#\\ProductSalesReportingTool\\CreateAndSeedProductSales.sql",
+              "RelativeToolTip": "CreateAndSeedProductSales.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-07-31T06:45:59.065Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
